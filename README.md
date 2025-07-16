@@ -36,9 +36,6 @@ MediCare is a modern, AI-powered healthcare appointment platform that allows use
 - Emergency: (555) 911-0000  
 - Appointments: (555) 123-4567  
 
-**Email**  
-- General: info@medicare.com  
-- Appointments: appointments@medicare.com  
 
 **Address**  
 123 Medical Center Drive  
@@ -60,17 +57,3 @@ Have a question? Send us a message directly through the contact form on the site
 - **API Integration**: AI matchmaking & video consultation APIs
 - **Deployment**: Vercel, Netlify, or AWS
 
-## 🛠️ Setup & Installation
-
-```bash
-# Clone the repo
-git clone https://github.com/your-username/medicare.git
-
-# Navigate into the directory
-cd medicare
-
-# Install dependencies (if using Node)
-npm install
-
-# Start development server
-npm start
